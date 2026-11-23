@@ -13,7 +13,7 @@ Voice typing for Windows 10 and 11. Hold or tap a global hotkey, speak, and the 
 types straight into whatever window has focus: your editor, a chat box, an email, a terminal,
 any web text field. Use <i>your own</i> speech-to-text API key, or install an optional local
 Whisper, Parakeet or Cohere model for fully offline dictation. <b>No QuickDictate subscription
-or account.</b> Free for personal and noncommercial use. Work use needs a licence: US$19.99 once or US$1.99 a month per installation.
+or account.</b> Free for personal and noncommercial use. Work use needs a licence: US$19.99 a year or US$1.99 a month per installation.
 </p>
 
 <p>
@@ -222,8 +222,8 @@ or ask on [Discord](https://discord.gg/PsWpeNUzhk).
 Free for personal use, and for nonprofit organisations and government bodies; a business may try it
 free for up to 10 days on each installation (see the additional permissions in [LICENSE](LICENSE)).
 Commercial use needs a license from LunarWerx Studios, one per installation:
-[US$19.99 once](https://checkout.connections.icu/licence/bf8dca80-4036-48ad-91f4-80baa1dbb9e3)
-(perpetual) or [US$1.99 a month](https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20)
+[US$19.99 a year](https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8)
+or [US$1.99 a month](https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20)
 (cancel any time at [checkout.connections.icu/manage](https://checkout.connections.icu/manage)). To
 move a license to another PC or ask for a refund, email [lunawerx@gmail.com](mailto:lunawerx@gmail.com).
 Redeem the key from your purchase email in **Settings › Licence**.
