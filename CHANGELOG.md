@@ -6,6 +6,50 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-16
+
+**TL;DR**
+
+- **Signed updates**: QuickDictate now verifies releases against Connections' pinned signing keys before installing (with a one-release GitHub fallback in 1.7.0).
+- **Check for problems, What's new, Send feedback, and built-in Uninstall**: built-in diagnostics, update highlights, a redacted feedback box, and a full in-app uninstaller.
+- **Instant hotkey updates**: changing dictation keys, mode, mouse buttons, or re-paste timing re-binds immediately on Save without restarting.
+- **Work licences and PC transfers**: work use is now US$19.99/year or US$1.99/month, with self-serve Move licence to this PC in Settings.
+- **Faster dictation and lighter idle usage**: Connections Dictation pastes as soon as live words settle, quiet mics stop waiting an extra 0.8 s, and Settings/pip avoid redundant work.
+- **Reliability and security fixes**: fixed STT key-pool testing, included all runtime files and local models in relocation/uninstall, and updated dependencies for RustSec advisories.
+
+<details><summary><b>Everything in 1.7.0</b></summary>
+
+### Added
+
+- **Check for problems.** Settings → Advanced → Help and feedback now has a button that runs read-only checks and shows a plain report: the microphone and Windows mic privacy, the dictation key, your provider key and its connection, autostart, the licence and whether this version is the latest. Each problem has a one-line fix. Copy takes the report; Send to LunarWerx opens the Send feedback box with it attached as diagnostics, and nothing is sent until you press Send.
+- **What's new after an update.** The first launch of a new version shows a card above the Settings pages with that version's changelog highlights, once per version and never on a fresh install. Dismiss hides it; Full changelog opens this file on GitHub.
+- **Uninstall QuickDictate from Settings → Advanced.** QuickDictate has no installer, so this is the uninstaller: an optional leaving survey (reason, note, reply email; Skip is fine and a failed send never blocks it), then a confirm step listing exactly what will go. It removes the Start with Windows entry and, by your choice, the licence record (kept by default so a reinstall stays licensed), your history, settings and stats (kept by default) and the API keys it stored, then closes and deletes the program file.
+- **Send feedback.** A new box (Settings → Advanced → Help and feedback, the About box's "Send feedback" link, and the tray menu's "Send feedback...") takes a kind, a message, an optional reply email and an optional "Include diagnostics" tick with the same redacted report the error-report page builds. "See what is sent" shows exactly what goes. Nothing leaves the PC until you press Send; a failed send copies your text to the clipboard and opens the GitHub issue page. The crash banner's "Send report" opens the box with diagnostics ticked.
+
+### Changed
+
+- **Updates are installed from a signed release manifest.** QuickDictate installs only what Connections has signed: the manifest must verify against keys pinned in the app, be for QuickDictate, be newer than your version, not be a replay, and not have expired, and the exe's address, size and SHA-256 come from it. A manifest that fails is refused and your installed copy is kept; a withdrawn release is never installed. The What's new card reads the same signed notes, with this changelog as its fallback. For 1.7.0 only, if the signed service cannot answer, GitHub's own latest release is used with every older check (including the Authenticode signer); that fallback is removed in the release after 1.7.0.
+- **New hotkeys work the moment you press Save; no restart.** Changing the dictation keys, the mode, the mouse buttons or the re-paste timing in Settings re-binds them straight away. Save & Restart is still there for the settings that need it.
+- **Work use is sold as US$19.99 a year or US$1.99 a month per installation.** The perpetual licence is no longer sold; a perpetual licence already held keeps working, and the Licence page calls it a lifetime licence. Both Buy buttons (Licence page, and the trial notice) open the yearly or monthly checkout.
+- **Move a licence to this PC from Settings › Licence.** A key already active on another PC now offers **Move licence to this PC**, which takes the licence off the old PC and licenses this one. Moves are limited per licence; the email link stays as the fallback.
+- **A business subscription that has ended now ends in the app.** A lapsed, cancelled or suspended subscription shows the notice for 3 days and then stops dictation; before, it kept working. Personal use is not affected, being offline or a Connections outage never ends a licence, and paying again brings the same key back by itself. A lifetime licence ends only if Connections revokes it.
+
+- **The daily update check now counts active installs.** It sends the app version, your Windows generation and build (e.g. `win11-26200`), CPU type, locale, and the random install id as an `X-Install-Id` header, and `new=1` once on a fresh install's first check. The server keeps only a salted hash of the id. Nothing else is sent; see the README and SECURITY.md.
+- **Connections Dictation pastes the moment you stop** once your live words have stopped changing, instead of waiting up to 2 s for the server to repeat them. Stop mid-word and it still waits for the server's last words.
+- **A quiet mic no longer adds 0.8 s after you stop.** When none of your audio was loud enough to count as speech, the after-stop listening window used to start at the stop itself; it now starts when the transcriber last sent words.
+- **Settings reads as sections and subsections.** Cards sit further apart, and the parts inside a card (AI cleanup, Offline models, Files, Licence key and the rest) are indented behind a thin accent line, so you can see where one section ends and the next begins.
+- **Switches that depend on another sit under it.** "Fade other audio" now sits under "Other audio", "Log full dictated text" and "Install updates without asking" are indented under their parent, and the per-app profiles editor greys out while per-app profiles are off.
+- **Lighter on the PC.** Requests to Connections reuse one connection instead of opening a new one each time, the cursor pip redraws only when it changes rather than on every mouse move, Settings no longer reads and unseals the sign-in file on every frame, and transcribing a file through Connections builds its upload in one copy instead of several.
+
+### Fixed
+
+- **API key testing and key-manager recovery.** Testing all speech-to-text keys no longer hits the AI cleanup key pool or endpoint after opening the cleanup key manager, and a failed save reopens the pool you were editing.
+- **Data-folder relocation and uninstall cleanup.** `remote_config` cache and remaining runtime files now stay with the data folder, and uninstall removes them along with downloaded local speech models.
+- **Settings, About, and diagnostics fixes.** Resolved remaining issues from the holistic engineering audit across settings UI, About window, and doctor checks.
+- **Security and dependency updates.** Updated `curve25519-dalek` (`5.1.0`), `serde_json` (`1.0.157`), `serde`/`serde_core`/`serde_derive` (`1.0.230`), and `pin-project-lite` (`0.2.19`) to address RustSec advisories (`RUSTSEC-2026-0620`, `0649`, `0650`, `0659`) and yanked crate versions.
+
+</details>
+
 ## [1.6.1] - 2026-11-12
 
 **TL;DR**

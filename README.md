@@ -221,12 +221,13 @@ or ask on [Discord](https://discord.gg/PsWpeNUzhk).
 
 Free for personal use, and for nonprofit organisations and government bodies; a business may try it
 free for up to 10 days on each installation (see the additional permissions in [LICENSE](LICENSE)).
-Commercial use needs a license from LunarWerx Studios, one per installation:
-[US$19.99 a year](https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8)
-or [US$1.99 a month](https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20)
-(cancel any time at [checkout.connections.icu/manage](https://checkout.connections.icu/manage)). To
-move a license to another PC or ask for a refund, email [lunawerx@gmail.com](mailto:lunawerx@gmail.com).
-Redeem the key from your purchase email in **Settings › Licence**.
+Commercial use needs a license from LunarWerx Studios: US$19.99 a year or US$1.99 a month per
+installation, [yearly](https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8)
+or [monthly](https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20)
+(cancel any time at [checkout.connections.icu/manage](https://checkout.connections.icu/manage)). Redeem
+the key from your purchase email in **Settings › Licence**. A licence moves to a new PC from **Settings › Licence**
+(**Move licence to this PC**; a licence has a limited number of moves). For a refund, or if
+the move does not work, email [lunawerx@gmail.com](mailto:lunawerx@gmail.com).
 
 The source code is private, © LunarWerx Studios. Copies of the code published here earlier keep the
 license they came with: MIT through v0.8.0, then [PolyForm Noncommercial 1.0.0](LICENSE).

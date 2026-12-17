@@ -241,6 +241,31 @@ jobs:
           body_path: RELEASE_NOTES.md
           fail_on_unmatched_files: true
 
+      # Releases Connections signs what the updater installs. Publish: the plane downloads quickdictate.exe from the
+      # release above, hashes it itself and refuses a mismatch with this digest (a DRAFT, not served). Promote: it signs
+      # the manifest (What's new taken from RELEASE_NOTES.md, the release body) and serves it. Auth is this job's own OIDC
+      # token (environment release, this workflow on main), the one identity the plane accepts for quickdictate.
+      - name: Sign the release with Releases Connections
+        shell: pwsh
+        run: |
+          $origin = 'https://releases.connectionsapi.com'
+          $version = $env:RELEASE_TAG.TrimStart('v')
+          $oidc = (Invoke-RestMethod -Uri "$($env:ACTIONS_ID_TOKEN_REQUEST_URL)&audience=$origin" `
+            -Headers @{ Authorization = "Bearer $env:ACTIONS_ID_TOKEN_REQUEST_TOKEN" }).value
+          $hash = (Get-FileHash -LiteralPath out/quickdictate.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          $headers = @{
+            Authorization = "Bearer $oidc"
+            'x-connections-sdk' = 'quickdictate-release-workflow'
+            'x-connections-protocol' = 'releases/1'
+            'x-app-version' = $version
+          }
+          $body = @{ version = $version; tag = $env:RELEASE_TAG; assets = @(@{ name = 'quickdictate.exe'; sha256 = $hash }) } |
+            ConvertTo-Json -Depth 4
+          Invoke-RestMethod -Method Post -Uri "$origin/v1/apps/quickdictate/releases" -Headers $headers `
+            -ContentType 'application/json' -Body $body | Out-Null
+          Invoke-RestMethod -Method Post -Uri "$origin/v1/apps/quickdictate/releases/$version/promote" -Headers $headers | Out-Null
+          Write-Host "[releases] signed $env:RELEASE_TAG sha256:$hash"
+
       # The website (QuickDictate/quickdictate.github.io) rewrites the version label and
       # JSON-LD that crawlers and no-JS visitors read from the latest release, via its
       # sync-version workflow: daily at 06:40 UTC, or at once on this repository_dispatch.
