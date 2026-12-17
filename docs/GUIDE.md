@@ -229,7 +229,7 @@ A hotkey doesn't have to be a key. The middle button and the two thumb buttons m
 | `mouse4` | First thumb button, usually labelled **Back**. Aliases: `mouseback`, `xbutton1`, `x1` |
 | `mouse5` | Second thumb button, usually labelled **Forward**. Aliases: `mouseforward`, `xbutton2`, `x2` |
 
-Record one the same way you record a key: click the dot inside the hotkey field in Settings, then press the button. Modifiers work too, so `"hold_hotkey": "ctrl+mouse4"` is valid.
+Record one the same way you record a key: click the hotkey field in Settings, then press the button. Modifiers work too, so `"hold_hotkey": "ctrl+mouse4"` is valid.
 
 Three things worth knowing:
 

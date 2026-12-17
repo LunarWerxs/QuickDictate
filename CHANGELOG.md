@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-17
+
+### Fixed
+
+- **Clicking a hotkey field in Settings now starts recording immediately.** Previously the field opened a blinking text cursor and only the small record dot on the right edge armed capture. The field now shows `Press a key...` while listening, and clicking elsewhere, pressing Escape, or switching tabs cancels recording. (#12)
+
 ## [1.7.0] - 2026-12-16
 
 **TL;DR**
