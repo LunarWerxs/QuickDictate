@@ -6,6 +6,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-19
+
+**TL;DR**
+
+- **Cleaner Settings with Basic and Advanced modes**: a new Advanced toggle in the top right hides non-essential options until you need them, Settings sync moved into **Data & Sync**, and system options live in a redesigned **System** tab.
+- **Faster dictation and lower CPU use**: event-driven audio wakeups replace polling, AVX2 resampling speeds up 48 kHz conversion, instant failover switches away from failed API keys without waiting, and audio and UI hot paths avoid extra allocations.
+- **Smoother runtime and cleaner updates**: faster offline model loading, in-place log trimming, updated licence copy, and quieter background helpers.
+
+<details><summary><b>Everything in 1.8.0</b></summary>
+
+### Added
+
+- **Basic and Advanced Settings toggle.** Settings now opens in a clean Basic view with a single **Advanced** switch in the header to reveal power-user controls across Application, Dictation, Data & Sync, and System.
+
+### Changed
+
+- **Redesigned Settings navigation.** Settings sync moved off Application into a dedicated **Data & Sync** tab alongside Data folder controls. System options (diagnostics, logs, tray icon, and uninstall) are organized into clear cards on the **System** tab.
+- **Faster audio, lower idle CPU, and quicker failover.** Audio wakeups are now event-driven instead of polling, 48 kHz microphones use an AVX2 polyphase resampler, failed API keys trigger immediate failover without stalling the session, and the status pip and text pipeline avoid redundant allocations.
+- **Smoother runtime.** Offline model loading uses sequential I/O, log files trim in place, background helpers run without flashing console windows, and licence text has been refreshed.
+
+</details>
+
 ## [1.7.1] - 2026-12-17
 
 ### Fixed
