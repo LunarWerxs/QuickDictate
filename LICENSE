@@ -1,164 +1,89 @@
-QuickDictate is licensed under the PolyForm Noncommercial License 1.0.0,
-reproduced in full below.
+# QuickDictate Software License Agreement (Proprietary — All Rights Reserved)
 
-In plain terms: you may use, copy, modify, and share QuickDictate for
-personal use, or by a nonprofit organisation or government body, free of
-charge. Commercial use, after the free 10-day trial described below, requires a
-separate license from LunarWerx Studios, one per installation: US$19.99 a
-year at
-https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8,
-or US$1.99 a month at
-https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20
-(cancel any time at https://checkout.connections.icu/manage). A perpetual
-license already bought stays valid. To move a license to another PC, use
-Settings > Licence in QuickDictate; to ask for a refund, email
-lunawerx@gmail.com. For anything else, open an issue at
-https://github.com/LunarWerxs/QuickDictate/issues.
+**Required Notice:** Copyright © 2026 LunarWerx LLC. All Rights Reserved.
 
-Additional permissions from LUNARWERX LLC, which only add to the PolyForm
-Noncommercial License 1.0.0 below and take nothing away from it: any business
-may use QuickDictate free of charge to try it for up to 10 days from the day
-it first runs on each installation, and any nonprofit organisation or
-government body may use it free of charge for its own purposes.
+---
 
-Releases through v0.8.0 were published under the MIT License. Changing the
-terms of later releases does not retract the permissions already granted for
-those earlier copies; their MIT notice is preserved in this repository's
-history (the LICENSE file at commit d09000c).
+## Plain-English Summary (Non-Binding)
 
-Required Notice: Copyright (c) 2026 LunarWerx Studios (https://lunarwerx.com)
+This summary is for convenience only; the **Binding Terms** below govern your use of QuickDictate.
 
-----------------------------------------------------------------------
+- **Free for personal and qualified non-profit use:** Individuals using QuickDictate for personal, non-commercial purposes on their own devices, and qualified non-profit organizations (registered charities, schools/educational institutions, and non-profit public research organizations), may use QuickDictate free of charge.
+- **Commercial, business, and government use requires a paid license:** Any use by or on behalf of a for-profit business, freelancer/contractor doing paid work, commercial organization, or government office/agency requires a paid commercial license per installation after the 10-day evaluation period:
+  - **Yearly:** US$19.99/year per installation — <https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8>
+  - **Monthly:** US$1.99/month per installation — <https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20>
+  - Manage or cancel a subscription at any time at <https://checkout.connections.icu/manage>.
+  - Any perpetual commercial license already purchased remains valid under its existing terms.
+  - Move a license to another PC from **Settings › Licence** inside QuickDictate. For refunds or license help, email <lunawerx@gmail.com>. For bug reports or general questions, open an issue at <https://github.com/LunarWerxs/QuickDictate/issues>.
+- **No redistribution or modification:** You may not copy (except normal installation/backup), redistribute, resell, host as a service, modify, reverse engineer, or bypass license checks in QuickDictate.
+- **Earlier MIT releases:** Releases through v0.8.0 were published under the MIT License. Those terms remain in effect for those earlier copies (preserved in repository history at commit `d09000c`) and do not apply to v0.9.0 or later releases.
 
-# PolyForm Noncommercial License 1.0.0
+---
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+## Binding Terms
 
-## Acceptance
+This QuickDictate Software License Agreement ("**Agreement**") is a legal contract between **LunarWerx LLC**, a Missouri limited liability company trading as LunarWerx Studios ("**LunarWerx**", "**we**", "**us**"), and the individual or legal entity installing or using the Software ("**you**"). By downloading, installing, copying, or using QuickDictate, you agree to be bound by this Agreement. If you do not agree, do not install or use the Software.
 
-In order to get any license under these terms, you must agree
-to them as both strict obligations and conditions to all
-your licenses.
+### 1. Definitions
 
-## Copyright License
+- **"Software"** means the QuickDictate software application (version 0.9.0 and later, including all binaries, installers, source files where visible, resources, documentation, and updates provided by LunarWerx), excluding Third-Party Components.
+- **"Commercial Use"** means any use of the Software: (a) by or for the benefit of a for-profit business, corporation, partnership, sole proprietorship, or commercial enterprise; (b) by a freelancer, contractor, or consultant in connection with paid work or revenue-generating services; or (c) by any government body, agency, department, or public authority.
+- **"Qualified Non-Profit Organization"** means a bona fide registered charitable organization, accredited school or educational institution, or non-profit public research organization, acting solely for its non-commercial charitable, educational, or public research mission.
+- **"Installation"** means a single copy of the Software installed or executed on one physical or virtual Windows machine.
 
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
+### 2. Grant of License
 
-## Distribution License
+Subject to your strict compliance with this Agreement, LunarWerx grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and run the Software solely as follows:
 
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
+- **2.1 Personal & Qualified Non-Profit Free Tier.** If you are an individual using the Software strictly for personal, non-commercial home or hobby purposes, or if you are a Qualified Non-Profit Organization using the Software solely for your non-commercial mission, you may install and use the Software free of charge.
+- **2.2 Commercial / Business / Government Trial.** Any Commercial Use entity may evaluate the Software free of charge for up to **10 days** from the date the Software is first run in business/evaluation mode on each Installation. Upon expiration of the 10-day trial, continued Commercial Use on that Installation requires a valid, active paid Commercial License.
+- **2.3 Paid Commercial License.** Upon purchasing a paid Commercial License (US$19.99 per year or US$1.99 per month per Installation, or a previously issued perpetual license) and redeeming a valid license key, LunarWerx grants you the right to use the Software for Commercial Use on the number of active Installations covered by your license while your subscription or perpetual grant remains active and unrevoked. You may transfer an active license to a replacement PC using the in-app transfer feature (**Settings › Licence**, subject to reasonable transfer limits). Subscriptions renew automatically until cancelled at <https://checkout.connections.icu/manage>.
+- **2.4 Prior MIT Releases.** Releases of QuickDictate through v0.8.0 were published under the MIT License. This Agreement does not retract permissions already granted under the MIT License for unmodified or derivative copies of v0.8.0 or earlier (whose MIT notice is preserved in repository history at commit `d09000c`).
 
-## Notices
+### 3. Restrictions
 
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
+Except as expressly permitted by this Agreement or by non-waivable applicable law, you shall not, and shall not permit any third party to:
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+1. Copy, reproduce, distribute, publish, sell, resell, rent, lease, lend, sublicense, or otherwise transfer the Software or any license key to any third party;
+2. Host, operate, or provide the Software as a commercial SaaS, service bureau, hosted API, or remote multi-tenant service for third parties;
+3. Modify, adapt, translate, or create derivative works based on the Software;
+4. Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code, underlying algorithms, or licensing mechanisms of the Software;
+5. Circumvent, disable, tamper with, or bypass any license check, trial timer, cryptographic signature check, or usage restriction in the Software; or
+6. Remove, alter, or obscure any copyright, trademark, Required Notice, or proprietary rights notice in or on the Software.
 
-## Changes and New Works License
+### 4. Updates & Version Retirement
 
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
+LunarWerx may, at its sole discretion, release updates, patches, or new versions of the Software, or discontinue support or update feeds for older versions. Any update provided to you is governed by this Agreement unless accompanied by separate terms. LunarWerx reserves the right to retire legacy versions or remote endpoints at any time without obligation to maintain compatibility.
 
-## Patent License
+### 5. Ownership (All Rights Reserved)
 
-The licensor grants you a patent license for the software that
-covers patent claims the licensor can license, or becomes able
-to license, that you would infringe by using the software.
+The Software is licensed, not sold. LunarWerx LLC retains all right, title, and interest in and to the Software, including all copyrights, patents, trade secrets, trademarks, and other intellectual property rights worldwide. All rights not expressly granted to you in this Agreement are reserved by LunarWerx LLC.
 
-## Noncommercial Purposes
+### 6. Third-Party Components
 
-Any noncommercial purpose is a permitted purpose.
+The Software incorporates or links against third-party open-source libraries and optional runtime components governed by their respective third-party licenses, as disclosed in the accompanying third-party notices (`THIRD-PARTY-NOTICES.html`). Nothing in this Agreement limits your rights under, or grants you rights that supersede, the license terms of any applicable third-party open-source component. Local speech-to-text models and third-party cloud APIs you connect with your own keys are governed by their respective providers' terms.
 
-## Personal Uses
+### 7. Termination
 
-Personal use for research, experiment, and testing for
-the benefit of public knowledge, personal study, private
-entertainment, hobby projects, amateur pursuits, or religious
-observance, without any anticipated commercial application,
-is use for a permitted purpose.
+This Agreement is effective until terminated. Your rights under this Agreement terminate automatically without notice if you fail to comply with any term of this Agreement, if your commercial subscription expires or is cancelled/refunded, or if your license is revoked for breach or payment reversal. Upon termination, you must immediately cease all use of the Software and destroy or uninstall all copies in your possession or control. Sections 1, 3, 5, 6, 8, 9, 10, and 11 survive termination.
 
-## Noncommercial Organizations
+### 8. Disclaimer of Warranty
 
-Use by any charitable organization, educational institution,
-public research organization, public safety or health
-organization, environmental protection organization,
-or government institution is use for a permitted purpose
-regardless of the source of funding or obligations resulting
-from the funding.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED **"AS IS"** AND **"AS AVAILABLE"**, WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. LUNARWERX LLC DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, QUIET ENJOYMENT, AND NON-INFRINGEMENT.
 
-## Fair Use
+### 9. Limitation of Liability
 
-You may have "fair use" rights for the software under the
-law. These terms do not limit them.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LUNARWERX LLC OR ITS AFFILIATES, OFFICERS, EMPLOYEES, OR LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, OR USE, ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN NO EVENT SHALL LUNARWERX LLC'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT EXCEED THE AMOUNT YOU ACTUALLY PAID TO LUNARWERX LLC FOR THE SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM (OR US$10.00 IF YOU OBTAINED THE SOFTWARE FREE OF CHARGE).
 
-## No Other Rights
+### 10. Governing Law
 
-These terms do not allow you to sublicense or transfer any of
-your licenses to anyone else, or prevent the licensor from
-granting licenses to anyone else.  These terms do not imply
-any other licenses.
+This Agreement is governed by and construed in accordance with the laws of the **State of Missouri, United States of America**, without regard to its conflict-of-laws principles. Any dispute arising out of or relating to this Agreement or the Software shall be brought exclusively in the state or federal courts located in the State of Missouri, and you consent to the personal jurisdiction and venue of those courts.
 
-## Patent Defense
+### 11. Contact & Commercial Licensing
 
-If you make any written claim that the software infringes or
-contributes to infringement of any patent, your patent license
-for the software granted under these terms ends immediately. If
-your company makes such a claim, your patent license ends
-immediately for work on behalf of your company.
-
-## Violations
-
-The first time you are notified in writing that you have
-violated any of these terms, or done anything with the software
-not covered by your licenses, your licenses can nonetheless
-continue if you come into full compliance with these terms,
-and take practical steps to correct past violations, within
-32 days of receiving notice.  Otherwise, all your licenses
-end immediately.
-
-## No Liability
-
-***As far as the law allows, the software comes as is, without
-any warranty or condition, and the licensor will not be liable
-to you for any damages arising out of these terms or the use
-or nature of the software, under any kind of legal claim.***
-
-## Definitions
-
-The **licensor** is the individual or entity offering these
-terms, and the **software** is the software the licensor makes
-available under these terms.
-
-**You** refers to the individual or entity agreeing to these
-terms.
-
-**Your company** is any legal entity, sole proprietorship,
-or other kind of organization that you work for, plus all
-organizations that have control over, are under the control of,
-or are under common control with that organization.  **Control**
-means ownership of substantially all the assets of an entity,
-or the power to direct its management and policies by vote,
-contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the
-software under these terms.
-
-**Use** means anything you do with the software requiring one
-of your licenses.
-
+- **Licensor:** LunarWerx LLC (trading as LunarWerx Studios) — <https://lunarwerx.com>
+- **Commercial Checkout (Yearly, US$19.99/yr):** <https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8>
+- **Commercial Checkout (Monthly, US$1.99/mo):** <https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20>
+- **Manage / Cancel Subscription:** <https://checkout.connections.icu/manage>
+- **Licensing, Refunds & Inquiries:** <lunawerx@gmail.com>
+- **Public Issue Tracker:** <https://github.com/LunarWerxs/QuickDictate/issues>
