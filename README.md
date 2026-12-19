@@ -97,7 +97,7 @@ connection. Microphone audio stays on your PC.
 
 > [!TIP]
 > **Keeping the exe on your Desktop?** By default QuickDictate writes its `logs\` folder, usage
-> stats, and update cache next to itself. **Settings ▸ Advanced ▸ Files** moves them: click
+> stats, and update cache next to itself. **Settings > Data & Sync > Data folder** (toggle **Advanced** in the top right) moves them: click
 > **Use AppData** for `%LOCALAPPDATA%\QuickDictate`, or **Browse…** for anywhere you like.
 
 ## Use from AI tools (MCP)
@@ -115,7 +115,7 @@ For Claude Code, register it once:
 claude mcp add --scope user quickdictate -- "C:\path\to\quickdictate.exe" --mcp
 ```
 
-Other MCP clients take the same command in their JSON config. Settings ▸ Advanced has both, ready to
+Other MCP clients take the same command in their JSON config. Settings > System (with Advanced on) has both, ready to
 copy, with the exe's real path.
 
 - `list_engines` reports the installed local models and the cloud providers with a key, and which one

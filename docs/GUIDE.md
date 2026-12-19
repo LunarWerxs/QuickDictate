@@ -135,7 +135,7 @@ Switching providers later is just: change `stt_provider`, make sure that provide
 
 ## Per-App Profiles
 
-Override punctuation/spacing/replacement behavior per foreground application, resolved from `settings.json`'s `profiles` array. Settings ▸ Advanced shows an "Active profiles" editor for each profile's language, provider, and vocabulary; you add/edit/remove profiles themselves, and their match lists and text replacements, directly in `settings.json` (same as text replacements' bulk editor is really just a friendlier view onto the same file).
+Override punctuation/spacing/replacement behavior per foreground application, resolved from `settings.json`'s `profiles` array. Settings > System (with Advanced on) shows a "Per-app profiles" editor for each profile's language, provider, and vocabulary; you add/edit/remove profiles themselves, and their match lists and text replacements, directly in `settings.json` (same as text replacements' bulk editor is really just a friendlier view onto the same file).
 
 ```json
 "profiles": [
@@ -161,13 +161,13 @@ Override punctuation/spacing/replacement behavior per foreground application, re
 - **`stt_provider`** is resolved when you press the hotkey, using the window focused at that moment, so switching windows switches backend on the next dictation. A profile naming a provider that has no configured key (or an id that does not exist) logs a warning and falls back to the global provider, so a typo here can never leave you unable to dictate. Handy for dictating into a password manager or a private document through the offline `"local"` provider while everything else stays on a cloud one.
 - Note the asymmetry, and it is on purpose: **provider and language** come from the window focused when you *press* the hotkey, because that is when the connection is opened. **Text handling** (punctuation, spacing, replacements) comes from the window focused when the transcript is *pasted*, because that is where the text lands.
 - No `profiles` array (or an empty one) is byte-identical to today's behavior.
-- **`profiles_enabled`** (bool, default `true`) is the master on/off switch, with a matching "Enable per-app profiles" checkbox on the Advanced page in Settings -- flip it off to disable profile matching entirely (falling back to global settings) without deleting your `profiles` array.
+- **`profiles_enabled`** (bool, default `true`) is the master on/off switch, with a matching "Enable per-app profiles" checkbox on the System page in Settings (with Advanced on) -- flip it off to disable profile matching entirely (falling back to global settings) without deleting your `profiles` array.
 
 ## Apps that need a different paste (app-compatibility list)
 
 QuickDictate normally types short text as keystrokes and pastes long text with Ctrl+V. Some windows take only one of the two: a legacy-mode console, mintty (Git Bash) and PuTTY ignore Ctrl+V, a Remote Desktop session sees the remote clipboard unless clipboard redirection is on, and some games drop injected keystrokes altogether. Windows reports every injected key as delivered either way, so without help the text just never appears.
 
-A versioned list, checked against the focused window just before each paste, picks the delivery that works there. It ships inside the app (`assets/app-compat.json` in the source) and you can extend or override it without waiting for a release: put a `quickdictate-app-compat.json` in the data folder (next to the exe unless you moved it on the Advanced page, alongside `quickdictate-history.json`). It is re-read whenever it changes, its entries are checked before the built-in ones, and a file that does not parse is ignored (logged) in favour of the built-in list.
+A versioned list, checked against the focused window just before each paste, picks the delivery that works there. It ships inside the app (`assets/app-compat.json` in the source) and you can extend or override it without waiting for a release: put a `quickdictate-app-compat.json` in the data folder (next to the exe unless you moved it under Data & Sync (with Advanced on), alongside `quickdictate-history.json`). It is re-read whenever it changes, its entries are checked before the built-in ones, and a file that does not parse is ignored (logged) in favour of the built-in list.
 
 ```json
 {
@@ -213,7 +213,7 @@ A broader, pause-gated spoken-punctuation command set (saying "period", "comma",
 
 Pick which one is live with `"mode": "toggle"` or `"mode": "hold"`, and change the keys with `"toggle_hotkey"` / `"hold_hotkey"`. While a session is running, a little status pip appears near your cursor: amber = starting, green = listening, red "!" = something went wrong.
 
-The tray menu is deliberately bare, **Settings…**, **Hide tray icon** (asks first, then tucks QuickDictate away with no icon at all; hotkeys keep working, and launching QuickDictate again brings Settings back so you can untick it), a **Recent transcriptions** submenu (click any entry to **copy it to the clipboard**, up to the last 50, newest first, and kept across restarts and updates unless you turn that off on the Advanced page), and **Quit**. Everything else is inside the Settings window, which is organised as a nav rail down the left (**Application**, **Dictation**, **Vocabulary**, **History**, **Licence**, **Advanced**) showing one page at a time: the provider picker, the key manager (including **Bulk add** for one key per line and a live parallel "Test all" that hits the real APIs), the text-replacement editor, a per-field hotkey recorder, all the toggles, **Stats**, **About**, and **Save / Save & Restart** in the pinned bottom bar, and a **⋯ menu** (next to About) holding **Check for updates**, **Open log folder**, and **Edit settings.json** (for the advanced fields, in Notepad).
+The tray menu is deliberately bare, **Settings…**, **Hide tray icon** (asks first, then tucks QuickDictate away with no icon at all; hotkeys keep working, and launching QuickDictate again brings Settings back so you can untick it), a **Recent transcriptions** submenu (click any entry to **copy it to the clipboard**, up to the last 50, newest first, and kept across restarts and updates unless you turn that off on the System page), and **Quit**. Everything else is inside the Settings window, which is organised as a nav rail down the left (**Application**, **Dictation**, **Vocabulary**, **History**, **Data & Sync**, **Licence**, **System**) with a top-right **Advanced** switch for power-user options, showing one page at a time: the provider picker, the key manager (including **Bulk add** for one key per line and a live parallel "Test all" that hits the real APIs), the text-replacement editor, a per-field hotkey recorder, all the toggles, **Stats**, **About**, and **Save / Save & Restart** in the pinned bottom bar, and a **⋯ menu** (next to About) holding **Check for updates**, **Open log folder**, and **Edit settings.json** (for the advanced fields, in Notepad).
 
 One nice touch: the global hotkeys re-register themselves every minute, so dictation keeps working after sleep/resume, a session lock, or an RDP reconnect, the usual moments where global hotkeys quietly die.
 
@@ -291,7 +291,7 @@ Releases from v1.4.0 on are **code-signed**; earlier ones are not. QuickDictate 
 
 ## Uninstalling
 
-QuickDictate is one portable `.exe` with no installer, so removal is in the app: **Settings > Advanced > Uninstall QuickDictate...**
+QuickDictate is one portable `.exe` with no installer, so removal is in the app: **Settings > System > Uninstall QuickDictate...**
 
 1. **Why are you leaving?** Pick a reason, add a note and a reply email if you like (we write back if you leave one), or press Skip. If sending fails, the uninstall carries on.
 2. **Confirm.** The list shows exactly what will be removed. Three boxes change it:

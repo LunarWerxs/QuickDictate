@@ -11,7 +11,7 @@ happens.
 
 ## What it does
 
-A **"Settings sync"** card lives in the Settings window. Click *Sync settings
+A **"Settings sync"** card lives under **Settings > Data & Sync**. Click *Sync settings
 with Connections* and your system browser opens a normal sign-in page
 (OAuth Authorization Code + PKCE), your password never touches the app
 itself. Once signed in:
@@ -67,7 +67,7 @@ preference fields listed above.
 ## How to turn it on
 
 1. Open **Settings**.
-2. Find the **Settings sync** card and click **Sync settings with
+2. Open **Data & Sync**, find the **Settings sync** card, and click **Sync settings with
    Connections**.
 3. Sign in via the browser window that opens.
 4. Your preferences sync automatically from then on, on Settings-window open
@@ -75,7 +75,7 @@ preference fields listed above.
 
 ## How to turn it off
 
-Open **Settings**, find the **Settings sync** card, and click **Stop
+Open **Settings > Data & Sync**, find the **Settings sync** card, and click **Stop
 syncing**. This signs the app out, and QuickDictate goes back to fully
 local-only operation. Your synced settings, and up to 20 earlier versions
 Connections keeps so you can roll back, move to your Connections Trash, where
