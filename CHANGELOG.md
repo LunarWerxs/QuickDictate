@@ -6,6 +6,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-20
+
+**TL;DR**
+
+- **Microphone volume jump alerts with one-click restore**: QuickDictate warns you via Windows notification, tray tooltip, and a Settings banner if another app changes your microphone volume, and lets you restore it in one click.
+- **Adaptive silence detection**: dictation now adjusts to elevated background noise or cranked mic gain instead of hanging on the stop-to-paste tail or triggering false reconnects.
+- **Cleaner error status**: stale "Last error" lines in Settings clear automatically once a dictation succeeds.
+
+<details><summary><b>Everything in 1.8.1</b></summary>
+
+### Added
+
+- **Microphone volume jump alerts.** QuickDictate watches your default Windows microphone volume while following the system default. If another app (such as a game or voice chat) jumps or drops it by 20% or more, QuickDictate shows a warning balloon, updates the tray tooltip, and displays a banner in Settings with one-click **Restore** and **Keep** buttons. Returning the volume manually or switching microphones clears the alert automatically.
+
+### Fixed
+
+- **Adaptive silence floor for noisy microphones.** QuickDictate now adapts its silence threshold above elevated background noise instead of staying pinned to the fixed floor, preventing the stop-to-paste tail from hanging at its ceiling and stopping false stall reconnects. The threshold drops back to normal as soon as the mic gets quiet again.
+- **Stale "Last error" messages.** Settings now clears any leftover "Last error" line automatically after a dictation completes with transcribed text.
+
+</details>
+
 ## [1.8.0] - 2026-12-19
 
 **TL;DR**
