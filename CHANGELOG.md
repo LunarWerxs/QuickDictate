@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.8.2] - 2026-12-20
+
+**TL;DR**
+
+- **Instant microphone switching and volume-jump alerts**: QuickDictate now listens to Windows Core Audio push notifications instead of polling every 2 seconds, eliminating idle audio-device wakeups while reacting immediately to mic changes.
+- **Instant preferred-microphone updates**: changing your preferred microphone in Settings now takes effect immediately instead of waiting for a poll tick.
+
+<details><summary><b>Everything in 1.8.2</b></summary>
+
+### Improved
+
+- **Event-driven Windows Core Audio notifications.** Replaced the 2-second idle WASAPI/COM polling loop with `IMMNotificationClient` and `IAudioEndpointVolumeCallback` notifications, giving instant USB/RDP microphone switching and instant microphone volume-jump alerts with zero idle polling (keeping the 2-second poll as a fallback if COM notification registration is unavailable).
+- **Immediate Settings microphone switching.** Updating your preferred microphone in Settings now wakes the capture thread immediately so the switch happens right away.
+
+</details>
+
 ## [1.8.1] - 2026-12-20
 
 **TL;DR**
