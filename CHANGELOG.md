@@ -6,6 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.8.3] - 2026-12-22
+
+**TL;DR**
+
+- **Use your account from ChatGPT**: Settings sync has a **Use in ChatGPT** button while you are signed in.
+- **Off means off**: turning usage statistics off now also stops the app-opened event, and the privacy text matches what the app does.
+- **Steadier windows**: About can always be reopened, and the recording pip no longer leaks memory when it closes.
+
+<details><summary><b>Everything in 1.8.3</b></summary>
+
+### Added
+
+- **Use your account from ChatGPT.** Settings sync has a **Use in ChatGPT** button while you are signed in, and a small card may offer it after a save. It stops once you have connected.
+
+### Fixed
+
+- **Turning usage statistics off now also stops the app-opened event.** It used to go out at every launch whatever the setting said, and was not written down anywhere.
+- **The privacy text now matches the app.** The usage report has been on by default since 1.8.0 and also counts which settings are used; README, SECURITY and the guide still said it was off by default.
+- **The About window can always be reopened.** If Windows could not start its thread, QuickDictate kept treating About as open, and every later click did nothing until a restart.
+- **The recording pip frees its bitmap when it closes.** It was deleted while still in use by its drawing surface, which Windows refuses, so the memory leaked.
+
+</details>
+
 ## [1.8.2] - 2026-12-20
 
 **TL;DR**
@@ -194,8 +217,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   app knew the difference. Now the first launch asks once, in Settings, whether
   you use it for a for-profit business. Personal use, and use by charities,
   schools, public research, public safety, health and environmental
-  organisations and government, stays free and is
-  never nagged or locked. Choosing business first opens a short explanation
+  organisations and government, is free and is
+  not nagged or locked. Choosing business first opens a short explanation
   (business use needs a licence, the 10-day free trial, and what happens when
   it ends) with a **Back** button, and nothing is recorded until you start the
   trial. Business use gets a 10-day free trial with everything working; in its
@@ -614,7 +637,7 @@ items, and adds the fade.
 
 ### Added
 
-- **A commercial licence you can simply buy.** QuickDictate stays free for personal and other
+- **A commercial licence you can simply buy.** QuickDictate is free for personal and other
   noncommercial use. Commercial use is now US$19.99 once (a perpetual licence covering every
   release) or US$1.99 a month, per installation, through Connections' hosted checkout, instead
   of "open an issue to arrange one". Links and terms are in `LICENSE`, the README, the guide and

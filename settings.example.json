@@ -70,6 +70,6 @@
   "polish_keys": [],
 
   "error_reporting_enabled": false,
-  "share_usage_stats": false,
+  "share_usage_stats": true,
   "persist_history": true
 }
