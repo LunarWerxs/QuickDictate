@@ -1,55 +1,42 @@
-<div align="center">
+<a href="https://quickdictate.lunarwerx.com/"><img src="assets/readme.webp" alt="QuickDictate: talk instead of type, in any app" width="100%"></a>
 
-<a href="https://quickdictate.lunarwerx.com/">
-  <img src="assets/og-image.png" alt="QuickDictate, talk instead of type, in any app" width="820">
-</a>
+# QuickDictate
 
-<h1>QuickDictate</h1>
+Voice typing for Windows 10 and 11. Press a key, talk, and your words are typed wherever your cursor is.
 
-<p><b>Press a key, talk, and your words land wherever your cursor already is.</b></p>
+**[Download for Windows](https://github.com/LunarWerxs/QuickDictate/releases/latest/download/quickdictate.exe)** · [Website](https://quickdictate.lunarwerx.com/) · [Full guide](docs/GUIDE.md) · [What's new](CHANGELOG.md)
 
-<p>
-Voice typing for Windows 10 and 11. Hold or tap a global hotkey, speak, and the transcript
-types straight into whatever window has focus: your editor, a chat box, an email, a terminal,
-any web text field. Use <i>your own</i> speech-to-text API key, or install an optional local
-Whisper, Parakeet or Cohere model for fully offline dictation. <b>No QuickDictate subscription
-or account.</b> Free for personal and noncommercial use. Work use needs a licence: US$19.99 a year or US$1.99 a month per installation.
-</p>
+[![Release](https://img.shields.io/github/v/release/LunarWerxs/QuickDictate?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/QuickDictate/releases) [![Downloads](https://img.shields.io/github/downloads/LunarWerxs/QuickDictate/total?color=2e7df6)](https://github.com/LunarWerxs/QuickDictate/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/QuickDictate?color=f6b02e)](https://github.com/LunarWerxs/QuickDictate/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
 
-<p>
-  <a href="https://github.com/LunarWerxs/QuickDictate/releases/latest/download/quickdictate.exe"><b>⬇️ Download for Windows</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://quickdictate.lunarwerx.com/"><b>🌐 Website</b></a>
-  &nbsp;·&nbsp;
-  <a href="docs/GUIDE.md">📖 Full guide</a>
-  &nbsp;·&nbsp;
-  <a href="CHANGELOG.md">📝 What's new</a>
-</p>
+## TL;DR
 
-<p>
-  <a href="https://github.com/LunarWerxs/QuickDictate/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/QuickDictate?label=release&color=2e7df6" alt="Latest release"></a>
-  <a href="https://github.com/LunarWerxs/QuickDictate/releases/latest"><img src="https://img.shields.io/github/downloads/LunarWerxs/QuickDictate/total?color=2e7df6&label=downloads" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6" alt="Windows 10/11 x64">
-  <img src="https://img.shields.io/badge/signed-LUNARWERX_LLC-3ddc84" alt="Code-signed by LUNARWERX LLC">
-  <a href="https://github.com/LunarWerxs/QuickDictate/stargazers"><img src="https://img.shields.io/github/stars/LunarWerxs/QuickDictate?color=f6b02e" alt="Stars"></a>
-  <a href="https://discord.gg/PsWpeNUzhk"><img src="https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
-</p>
+- **Types into any window:** your editor, a chat, an email, a terminal, a web form.
+- **Hold a key or tap it.** You pick the key, mouse buttons included.
+- **Use your own speech key** from ElevenLabs, Deepgram, OpenAI, AssemblyAI, DashScope or Google.
+- **Or go fully offline.** Three speech models run on your PC and nothing leaves it.
+- **Learns your words.** Add names and jargon, and fix the ones it keeps mishearing.
+- **One small signed file.** No installer and no QuickDictate account.
+- **Free for personal use.** Work use is US$19.99 a year or US$1.99 a month per installation.
 
-</div>
+<img src="docs/images/settings.png" alt="The QuickDictate settings window" width="560">
 
-<br>
+## 🚀 Quick start
 
-<div align="center">
-  <img src="docs/images/settings.png" alt="The QuickDictate settings window" width="480">
-  <br>
-  <sub><i>Everything lives in one small settings window: providers, keys, hotkeys, and toggles.</i></sub>
-</div>
+1. **[Download `quickdictate.exe`](https://github.com/LunarWerxs/QuickDictate/releases/latest/download/quickdictate.exe)** from the latest release.
+2. Run it. With no provider configured, Settings opens for you.
+3. Pick how you want to transcribe:
+   - **Cloud:** choose one of the six services and use **Manage keys…** to paste your API key.
+   - **Offline:** choose **Local (offline)**, select Cohere, Whisper or Parakeet, and click **Install**.
+4. Click **Save**, then press **F13** to hold or **F14** to toggle and start talking.
 
-QuickDictate is a Windows tray app for voice dictation and speech to text. It types your speech
-directly into whatever window has focus, using your own API key from one of six cloud providers
-(ElevenLabs, Deepgram, OpenAI, AssemblyAI, DashScope or Google) or an optional fully offline local
-model, with no QuickDictate account, subscription, or dashboard involved. One small signed `.exe`,
-no installer.
+> [!TIP]
+> Prefer files to forms? QuickDictate keeps one readable `settings.json` next to the executable.
+> Start from [`settings.example.json`](settings.example.json) or edit the generated file.
+
+> [!TIP]
+> **Keeping the exe on your Desktop?** By default QuickDictate writes its `logs\` folder, usage
+> stats, and update cache next to itself. **Settings > Data & Sync > Data folder** (toggle **Advanced** in the top right) moves them: click
+> **Use AppData** for `%LOCALAPPDATA%\QuickDictate`, or **Browse…** for anywhere you like.
 
 ## 🔌 Fully offline dictation
 
@@ -72,6 +59,9 @@ connection. Microphone audio stays on your PC.
 
 ## ✨ What you get
 
+<details>
+<summary>The full list</summary>
+
 | | |
 | :-- | :-- |
 | 🔑 **Cloud or fully local** | Six bring-your-own-key services plus three optional offline models. Switch whenever you like. |
@@ -82,25 +72,12 @@ connection. Microphone audio stays on your PC.
 | 🤖 **Works with AI tools** | Dictate prompts into Claude, ChatGPT, Cursor or any terminal, or run it as an MCP server so an AI app can transcribe audio files. |
 | 🔒 **Your data stays yours** | Cloud audio goes only to the engine you pick; Local audio never leaves the PC. Optional settings sync is opt-in, and updates ask before installing. |
 
-## 🚀 Quick start
-
-1. **[Download `quickdictate.exe`](https://github.com/LunarWerxs/QuickDictate/releases/latest/download/quickdictate.exe)** from the latest release.
-2. Run it. With no provider configured, Settings opens for you.
-3. Pick how you want to transcribe:
-   - **Cloud:** choose one of the six services and use **Manage keys…** to paste your API key.
-   - **Offline:** choose **Local (offline)**, select Cohere, Whisper or Parakeet, and click **Install**.
-4. Click **Save**, then press **F13** to hold or **F14** to toggle and start talking.
-
-> [!TIP]
-> Prefer files to forms? QuickDictate keeps one readable `settings.json` next to the executable.
-> Start from [`settings.example.json`](settings.example.json) or edit the generated file.
-
-> [!TIP]
-> **Keeping the exe on your Desktop?** By default QuickDictate writes its `logs\` folder, usage
-> stats, and update cache next to itself. **Settings > Data & Sync > Data folder** (toggle **Advanced** in the top right) moves them: click
-> **Use AppData** for `%LOCALAPPDATA%\QuickDictate`, or **Browse…** for anywhere you like.
+</details>
 
 ## Use from AI tools (MCP)
+
+<details>
+<summary>Connect it to Claude and others</summary>
 
 QuickDictate can also serve as a transcription tool for AI apps. Run it with `--mcp` and it speaks the
 Model Context Protocol over stdio, with no window, tray icon or hotkey:
@@ -123,13 +100,12 @@ copy, with the exe's real path.
 - `transcribe_file` takes an absolute path to a wav, mp3, m4a/mp4, aac, flac or ogg file, with
   optional `engine` and `language`. It returns the text, the duration and the engine used.
 
-## 📚 Learn more
-
-Every setting, per-provider setup, and the privacy details live in the
-**[complete guide](docs/GUIDE.md)**, with provider-specific notes in
-**[docs/providers.md](docs/providers.md)**, including local model and storage details.
+</details>
 
 ## ⚖️ How it compares
+
+<details>
+<summary>Beside Wispr Flow, Talon Voice and Windows Voice Access</summary>
 
 QuickDictate isn't the only hotkey dictation tool out there. Here's how it stacks up against a few
 real alternatives, based on their own public sites as of 2026-08:
@@ -148,7 +124,12 @@ cloud subscription. Talon Voice solves a different problem: it's a scriptable, h
 system built around voice commands, not open-ended dictation. Windows Voice Access is free and
 on-device, but it only offers Windows' own recognizer, with no choice of engine or provider.
 
+</details>
+
 ## ❓ FAQ
+
+<details>
+<summary>Questions and answers</summary>
 
 **Is QuickDictate free?**
 QuickDictate itself is free for personal and any other noncommercial use, with no subscription or
@@ -212,10 +193,31 @@ Releases from v1.4.0 on are code-signed by LUNARWERX LLC, and every release publ
 antivirus tools flag as a false positive. A new signature also takes a while to build SmartScreen
 reputation: click **More info** → **Run anyway**.
 
+</details>
+
+## 📚 Learn more
+
+Every setting, per-provider setup, and the privacy details live in the
+**[complete guide](docs/GUIDE.md)**, with provider-specific notes in
+**[docs/providers.md](docs/providers.md)**, including local model and storage details.
+
 ## 🐛 Feedback
 
 Bug reports and ideas are welcome: [open an issue](https://github.com/LunarWerxs/QuickDictate/issues/new/choose)
 or ask on [Discord](https://discord.gg/PsWpeNUzhk).
+
+## What QuickDictate is
+
+<details>
+<summary>The longer description</summary>
+
+QuickDictate is a Windows tray app for voice dictation and speech to text. It types your speech
+directly into whatever window has focus, using your own API key from one of six cloud providers
+(ElevenLabs, Deepgram, OpenAI, AssemblyAI, DashScope or Google) or an optional fully offline local
+model, with no QuickDictate account, subscription, or dashboard involved. One small signed `.exe`,
+no installer. QuickDictate is made by [LunarWerx Studios](https://lunarwerx.com), an independent software studio.
+
+</details>
 
 ## 📄 License
 
