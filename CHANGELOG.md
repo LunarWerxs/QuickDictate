@@ -6,6 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.8.4] - 2026-12-23
+
+**TL;DR**
+
+- **Hold to paste again no longer waits for you to let go**: your last dictation is pasted the moment the hold time is up.
+- **Settings opens on how to start talking**: your shortcut, whether dictation is ready, and a button to fix it if it is not.
+- **Switching Windows between light and dark** no longer leaves Settings unreadable.
+
+<details><summary><b>Everything in 1.8.4</b></summary>
+
+### Changed
+
+- The Application page now opens on how to start talking: the shortcut that is set, whether dictation is ready, and what is in the way if it is not, with the button that fixes it.
+- Grey descriptions in the dark theme are a little lighter, so they are easier to read.
+- **The card that offers QuickDictate from an AI assistant** can show a button for each assistant, a picture and its own colour, all sent by the Connections server.
+
+### Fixed
+
+- **Holding the toggle key pastes your last dictation again as soon as the hold time is up**, instead of waiting for you to let go. A hotkey with modifiers (Ctrl+Shift+D, say) still waits, so the held letter is not typed into your text.
+- Settings no longer shows unreadable controls after the Windows light or dark theme is changed while QuickDictate is running.
+
+</details>
+
 ## [1.8.3] - 2026-12-22
 
 **TL;DR**
