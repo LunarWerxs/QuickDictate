@@ -6,6 +6,56 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-25
+
+**TL;DR**
+
+- **Starts on a clean Windows**: QuickDictate no longer needs Microsoft's Visual C++ runtime. Local speech still does, and tells you where to get it.
+- **Pick your microphone and add per-app profiles in Settings**, without editing settings.json.
+- **Quiet microphones keep the last word**, and a microphone that disconnects while you speak is reported at once.
+- **A typo in settings.json no longer moves your data or overwrites your synced settings.**
+- **Screen readers can read Settings.**
+
+<details><summary><b>Everything in 1.9.0</b></summary>
+
+### Added
+
+- **Choose your microphone in Settings.** Until now it could only be set in settings.json.
+- **Add a per-app profile from Settings.** Profiles were advertised, but making one meant editing settings.json.
+- **Screen readers can read Settings.** Its controls now have names and are visible to Windows accessibility tools.
+
+### Changed
+
+- **QuickDictate no longer stars its GitHub project by itself.** The free version may ask you instead, and it only acts if you click.
+- `transcribe_file` sends up to three chunks of a long recording to the cloud provider at once, so an hour of audio comes back in less than half the time on a fast connection.
+- The key test says "could not reach" when you are offline, instead of marking a good key as failing.
+- The local model starts loading when you press the hotkey, not after you let go.
+- A model download survives a dropped connection: it carries on from where it was instead of starting again.
+- A single typing key (a letter, Space, Tab, Enter) can no longer be picked as a hotkey, because it would stop working in every other app. One you already use keeps working.
+- Dictated file names, paths and links keep their spelling: `package.json` stays `package.json`.
+
+### Fixed
+
+- **Settings that fail to load are never treated as your choice.** A typo in settings.json, or a file held by another program, no longer moves your data folder, turns off Start with Windows, or sends defaults to your synced account. Saving over such a file keeps a copy first.
+- **QuickDictate starts on a clean Windows.** It needed Microsoft's Visual C++ runtime, which Windows does not include. Local speech still needs it, and now says so before downloading a model.
+- **Quiet microphones keep the last word**, and so does a local dictation on a slow PC.
+- **A microphone that disconnects while you speak is reported at once**, not after you let go.
+- A press with no API key saved says so, instead of saying the key was not accepted.
+- A key you typed but did not add is kept when you click Done.
+- Replacement rules that start or end with punctuation, such as `C++`, now work.
+- AI cleanup says plainly when dictated text goes to OpenAI, and its setup steps match the app.
+- "Check for problems" finds setups it used to pass.
+- **Settings sync:** a failed first download can no longer be followed by a save that overwrites your cloud copy; "Stop syncing" says so when the cloud copy could not be deleted; and a refused sign-in for Connections dictation offers the sign-in again.
+- A change you make to settings.json by hand is noticed however long ago you made it.
+- "Paste again" is gone from the Settings history, because it pasted into Settings itself. **Copy** stays, and so do the hotkey and the tray item.
+- An app that opens a second sound while quieted no longer stays quiet afterwards.
+- An update that is already downloaded is not downloaded again each day.
+- Problem reports remove dictated words from two more kinds of log line, and the whole Windows user folder name.
+- Uninstall leaves other programs' files in a shared `logs` folder alone, and removes the set-aside settings copy, which can hold API keys.
+- Statistics no longer count a PC twice when it returns after six months, and usage counts continue after a reset.
+
+</details>
+
 ## [1.8.4] - 2026-12-23
 
 **TL;DR**
