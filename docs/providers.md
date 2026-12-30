@@ -30,7 +30,7 @@ the others can stay empty. The Local provider needs no key.
 
 - **`stt_provider` value:** `"elevenlabs"`
 - **Key array:** `"elevenlabs_keys"`
-- **Engine:** ElevenLabs Scribe v2 realtime (streaming)
+- **Engine:** ElevenLabs Scribe v3 Live (`scribe_v3_live`, streaming; batch file transcription uses `scribe_v3`)
 
 **Getting a key:**
 1. Go to <https://elevenlabs.io/app/settings/api-keys>.
@@ -69,7 +69,7 @@ change over time.
 
 - **`stt_provider` value:** `"openai"`
 - **Key array:** `"openai_keys"`
-- **Engine:** `gpt-live-transcribe` via OpenAI's GA Realtime API, streaming at 24 kHz
+- **Engine:** `gpt-live-transcribe` via OpenAI's GA Realtime API, streaming at 24 kHz (batch file transcription uses `gpt-transcribe`)
 
 **Getting a key:**
 1. Go to <https://platform.openai.com/api-keys>.
@@ -99,7 +99,7 @@ rates; pricing drifts and varies by model.
 
 - **`stt_provider` value:** `"assemblyai"`
 - **Key array:** `"assemblyai_keys"`
-- **Engine:** AssemblyAI Universal-Streaming (v3), streaming, English
+- **Engine:** AssemblyAI STT-3.7 Realtime (`assemblyai-stt-3-7-realtime`), streaming, 32 languages with code-switching
 
 **Getting a key:**
 1. Go to <https://www.assemblyai.com/dashboard/signup>.
@@ -107,8 +107,7 @@ rates; pricing drifts and varies by model.
 3. Copy your API key from the dashboard.
 4. Paste it into `assemblyai_keys` in `settings.json`.
 
-**Notes:** Streaming provider (live word count). Universal-Streaming v3 in
-QuickDictate is English-only.
+**Notes:** Streaming provider (live word count) across 32 languages with native mid-sentence code-switching and keyterm prompting. Use `stt_model` to override (e.g. `assemblyai-stt-3-7-realtime-agent`).
 
 **Pricing:** Check AssemblyAI's official pricing page for current rates;
 figures drift.
@@ -193,29 +192,57 @@ current rates and free-tier limits; both drift over time.
 
 ---
 
+## Mistral (Voxtral Realtime)
+
+- **`stt_provider` value:** `"mistral"`
+- **Key array:** `"mistral_keys"`
+- **Engine:** Mistral Voxtral Mini Transcribe Realtime (`voxtral-mini-transcribe-realtime-3`), streaming across 50+ languages
+
+**Getting a key:**
+1. Go to <https://console.mistral.ai/api-keys>.
+2. Create an API key and copy it.
+3. Paste it into `mistral_keys` in `settings.json`.
+
+**Notes:** Streaming provider (live word count). Connects over WebSocket with 16 kHz PCM16 audio and returns incremental deltas.
+
+---
+
+## Groq (batch)
+
+- **`stt_provider` value:** `"groq"`
+- **Key array:** `"groq_keys"`
+- **Engine:** Groq Whisper Large v3 Turbo (`whisper-large-v3-turbo`), fast batch REST transcription (also supported by MCP `transcribe_file`)
+
+**Getting a key:**
+1. Go to <https://console.groq.com/keys>.
+2. Create an API key and copy it.
+3. Paste it into `groq_keys` in `settings.json`.
+
+**Notes:** Batch provider — audio uploads on release for fast, low-cost transcription via Groq's OpenAI-compatible endpoint.
+
+---
+
 ## Local (offline)
 
 - **`stt_provider` value:** `"local"`
 - **Key array:** none
-- **Mode:** offline batch; the transcript arrives after hotkey release
-- **Runtime:** pinned `transcribe.cpp` 0.2.4 CPU/Vulkan package (about 17 MB
-  to download)
+- **Mode:** Live offline streaming (**TinyASR** — pure Rust, CPU-only, ~32 MiB, no DLL or VC++ runtime required) or offline batch (`transcribe.cpp` models — transcript arrives after hotkey release)
+- **Runtime:** pinned `transcribe.cpp` 0.6.0 CPU/Vulkan package (about 18 MB to download) for GGUF models; TinyASR is built directly into QuickDictate
 
-0.2.4 replaced 0.1.3 on 2026-10-02. It fixes Whisper silently dropping the end
-of a sentence after a pause when a vocabulary prompt is set, frees the GPU
-scratch memory after each run, trims Parakeet's memory use, and no longer
-cuts long outputs short. An installed model is kept: the app fetches only the
-new runtime the first time it starts (or the first time you dictate), then
-removes the old one unless another running copy is still using it.
+0.6.0 replaced 0.2.4 on 2026-12-30, adding support for Cohere Transcribe 2.0, Cohere Transcribe 2.0 Nano, and newer streaming architectures. Existing installed models are kept: the app fetches only the new runtime when needed.
 
 Choose **Local (offline)** in Settings. Pick any model, click **Install**, wait
 for the verified download, then Save. You can install any or all of the models:
 
 | `local_model` | Model | Download | Intended tradeoff |
 |---|---|---:|---|
-| `cohere-q5` | Cohere Transcribe 03-2026 Q5_K_M | 1.65 GiB | Default; near-lossless accuracy/size balance |
+| `tinyasr-en` | TinyASR Live (EN/ES/IT/PT, INT4 Zipformer) | 33 MiB | Live streaming while you speak · CPU-only · no VC++ runtime |
+| `cohere-2-q5` | Cohere Transcribe 2.0 Q5_K_M | 1.55 GiB | Default; best accuracy across 14 languages |
+| `cohere-2-nano-q5` | Cohere Transcribe 2.0 Nano Q5_K_M | 368 MiB | Fast and compact; 14 languages |
+| `parakeet-v3-q5` | NVIDIA Parakeet TDT 0.6B v3 Q5_K_M | 524 MiB | Smallest GGUF; 25 European languages |
 | `whisper-turbo-q5` | Whisper Large v3 Turbo Q5_K_M | 591 MiB | Broadest language coverage (100 languages) |
-| `parakeet-v3-q5` | NVIDIA Parakeet TDT 0.6B v3 Q5_K_M | 524 MiB | Smallest and fastest; 25 European languages |
+
+Legacy `cohere-q5` installs continue to resolve automatically so existing users never lose their downloaded weights.
 
 Parakeet is the quickest to load and to transcribe: on an RTX 4070 Ti it
 prewarmed in 1.7 s and decoded a short test phrase in 0.12 s, where Cohere took

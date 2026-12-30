@@ -6,6 +6,36 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-12-30
+
+**TL;DR**
+
+- **Live offline streaming with Telegram's TinyASR**: ~33 MiB pure-Rust model that streams words as you speak on any CPU with no separate DLL and no Visual C++ runtime.
+- **Upgraded cloud models**: ElevenLabs `scribe_v3_live` (and `scribe_v3` batch), AssemblyAI `assemblyai-stt-3-7-realtime` (32 languages + code-switching), and OpenAI `gpt-transcribe` batch.
+- **Two new cloud providers**: Mistral Voxtral Realtime (streaming, 50+ languages) and Groq Whisper Large v3 Turbo (fast, low-cost batch).
+- **Upgraded local engine**: `transcribe.cpp` 0.6.0 with **Cohere Transcribe 2.0** (new default) and **Cohere Transcribe 2.0 Nano**.
+- **Automated model-freshness check**: weekly check and CI guard to catch newer upstream models and runtimes automatically.
+
+<details><summary><b>Everything in 1.11.0</b></summary>
+
+### Added
+
+- **TinyASR Live (offline, streaming).** Telegram's Apache-2.0 INT4 Zipformer engine runs directly inside QuickDictate with zero extra DLLs and no Visual C++ runtime needed. Downloads a ~33 MiB pack (`en-es-it-pt`) plus Silero VAD and streams live words as you speak on plain CPU.
+- **Mistral Voxtral Realtime provider.** Added `"mistral"` (`voxtral-mini-transcribe-realtime-3`) streaming over WebSocket.
+- **Groq provider.** Added `"groq"` (`whisper-large-v3-turbo`) for fast batch dictation and MCP `transcribe_file`.
+- **Cohere Transcribe 2.0 & 2.0 Nano.** Added `cohere-2-q5` (new local default) and `cohere-2-nano-q5` via `transcribe.cpp` 0.6.0. Existing `cohere-q5` installs continue to work automatically.
+- **Automated model-freshness checker.** Added `scripts/check_models.py`, unit tests, CI doc-sync enforcement, and a weekly `model-watch.yml` workflow.
+
+### Changed
+
+- **ElevenLabs upgraded to Scribe v3.** Realtime streaming now defaults to `scribe_v3_live` (with up to 100 keyterms) and MCP file transcription uses `scribe_v3`.
+- **AssemblyAI upgraded to STT-3.7 Realtime.** Now sends `speech_model=assemblyai-stt-3-7-realtime`, unlocking 32 languages with mid-sentence code-switching.
+- **OpenAI batch transcription upgraded.** MCP `transcribe_file` now uses `gpt-transcribe`.
+- **Local runtime upgraded to `transcribe.cpp` 0.6.0.** Updated `ModelLoadParams` and `RunParams` layouts to match the v0.6.0 C ABI.
+- **Hotkey combo map.** Added 12 missing system and media keys to the egui key-name table.
+
+</details>
+
 ## [1.10.0] - 2026-12-30
 
 **TL;DR**
