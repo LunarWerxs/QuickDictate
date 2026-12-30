@@ -43,7 +43,7 @@
   "local_idle_unload_minutes": 10,
   "dashscope_intl": true,
   "update_auto_check": true,
-  "update_auto_install": false,
+  "update_install_by_itself": true,
   "protect_keys_at_rest": false,
   "install_id": "",
   "run_at_startup": false,

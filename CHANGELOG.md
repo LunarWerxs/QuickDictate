@@ -6,6 +6,33 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-30
+
+**TL;DR**
+
+- **AI cleanup on your ChatGPT plan**: no API key needed — sign in on OpenAI's page in Settings to clean up dictated text before pasting.
+- **New versions install by themselves** after checking our signature, when you are not dictating.
+- **Faster, lighter audio pipeline**: AVX2/SSE2 zero-round-trip audio resampling, smoother silence detection, ALAC/ADPCM/SIMD decoding, lighter hotkey polling, and earlier partial streaming.
+- **Updated About branding** (*LunarWerx LLC*) and optional cookieless launch check-ins (off with `DO_NOT_TRACK=1` or `QUICKDICTATE_NO_PING=1`).
+
+<details><summary><b>Everything in 1.10.0</b></summary>
+
+### Added
+
+- **AI cleanup on your ChatGPT plan.** No API key needed: in Settings › Application, turn on *Clean up with AI before pasting*, choose *ChatGPT plan* and press **Continue with ChatGPT**. You sign in on OpenAI's own page; the sign-in is kept sealed on this PC and is never synced. **Test** shows how fast it answers, and when your plan's limit is reached, text is pasted as it was heard.
+- **Anonymous usage check-ins.** Added cookieless `app_open` launch check-ins using QuickDictate's own key (disabled in debug builds, `DO_NOT_TRACK=1`, or `QUICKDICTATE_NO_PING=1`; no audio, dictated text, or personal data are sent).
+- **Broader audio format decoding.** Added ALAC, ADPCM, and SIMD-accelerated decoding via symphonia for audio file transcription.
+- **Smoothed silence detection.** Added `SmoothedVad` silence gating to avoid cutting off quiet words or triggering on brief clicks.
+
+### Changed
+
+- **New versions install by themselves.** Once a day QuickDictate looks for one, checks our signature, and restarts into it when you are not dictating. This is now on for everyone; Settings › *Install updates by itself* turns it off.
+- **Updated About branding.** Changed the About window wordmark fallback label to *LunarWerx LLC*.
+- **Faster, leaner audio and input pipeline.** Zero-round-trip F32 AVX2/SSE2 FIR resampling, AVX2 PCM-to-float conversion, `SetTimer`-based hotkey pollers, stack-allocated process path lookup, RAII clipboard locking, bounded early STT queue, and early partial streaming.
+- **Leaner dependency footprint.** Removed duplicate `win32`/`libloading` dependencies and synced `lw-perf`.
+
+</details>
+
 ## [1.9.0] - 2026-12-25
 
 **TL;DR**

@@ -51,7 +51,7 @@ the baseline file is owned by `src/sync/baseline.rs`.
   settings.
 - **Never syncs:** your **API keys**, microphone **audio**, or **transcripts**.
   Also excluded: window position/size and other per-machine or local-only
-  settings (e.g. `run_at_startup`, logging toggles, `update_auto_install`,
+  settings (e.g. `run_at_startup`, logging toggles, `update_install_by_itself`,
   `protect_keys_at_rest`), since those don't make sense to carry between
   machines.
 

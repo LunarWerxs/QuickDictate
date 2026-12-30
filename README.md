@@ -166,7 +166,8 @@ active.
 Your microphone audio goes only to the engine you select: a cloud provider with your own
 key, Connections Dictation (LunarWerx's own optional engine, only if you choose it and sign
 in), or nowhere, with the Local option. If you turn on the optional AI polish pass, the
-transcript text goes to the AI service you set for it. QuickDictate itself reports only two things: the update
+transcript text goes to the AI service you set for it: with your own API key, or on your own
+ChatGPT plan after you sign in. QuickDictate itself reports only two things: the update
 check, at most once a day while *Check for updates daily* is on, and, only if you opt in, a
 pseudonymous daily usage rollup (numbers only, never your words). An opt-in settings sync can also
 sync preferences like hotkeys and language, but never your API keys, audio, or transcripts.
