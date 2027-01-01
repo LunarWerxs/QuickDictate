@@ -245,7 +245,10 @@ jobs:
       # release above, hashes it itself and refuses a mismatch with this digest (a DRAFT, not served). Promote: it signs
       # the manifest (What's new taken from RELEASE_NOTES.md, the release body) and serves it. Auth is this job's own OIDC
       # token (environment release, this workflow on main), the one identity the plane accepts for quickdictate.
+      # The plane went off with the old Connections on 2026-12-31. The app then updates from the GitHub release above
+      # (src/update/signed.rs, `rescues`), so a plane that does not answer must not fail a release that is already public.
       - name: Sign the release with Releases Connections
+        continue-on-error: true
         shell: pwsh
         run: |
           $origin = 'https://releases.connectionsapi.com'

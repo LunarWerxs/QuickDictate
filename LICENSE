@@ -10,9 +10,9 @@ This summary is for convenience only; the **Binding Terms** below govern your us
 
 - **Free for personal and qualified non-profit use:** Individuals using QuickDictate for personal, non-commercial purposes on their own devices, and qualified non-profit organizations (registered charities, schools/educational institutions, and non-profit public research organizations), may use QuickDictate free of charge.
 - **Commercial, business, and government use requires a paid license:** Any use by or on behalf of a for-profit business, freelancer/contractor doing paid work, commercial organization, or government office/agency requires a paid commercial license per installation after the 10-day evaluation period:
-  - **Yearly:** US$19.99/year per installation — <https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8>
-  - **Monthly:** US$1.99/month per installation — <https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20>
-  - Manage or cancel a subscription at any time at <https://checkout.connections.icu/manage>.
+  - **Yearly:** US$19.99/year per installation — <https://licences.lunarwerx.com/quickdictate/buy/e51d0115-9780-4547-9f92-49d462e484a8>
+  - **Monthly:** US$1.99/month per installation — <https://licences.lunarwerx.com/quickdictate/buy/955db7f6-6561-4a30-85d7-569ea3b3ff20>
+  - Manage or cancel a subscription at any time at <https://licences.lunarwerx.com/quickdictate/>.
   - Any perpetual commercial license already purchased remains valid under its existing terms.
   - Move a license to another PC from **Settings › Licence** inside QuickDictate. For refunds or license help, email <lunawerx@gmail.com>. For bug reports or general questions, open an issue at <https://github.com/LunarWerxs/QuickDictate/issues>.
 - **No redistribution or modification:** You may not copy (except normal installation/backup), redistribute, resell, host as a service, modify, reverse engineer, or bypass license checks in QuickDictate.
@@ -37,7 +37,7 @@ Subject to your strict compliance with this Agreement, LunarWerx grants you a li
 
 - **2.1 Personal & Qualified Non-Profit Free Tier.** If you are an individual using the Software strictly for personal, non-commercial home or hobby purposes, or if you are a Qualified Non-Profit Organization using the Software solely for your non-commercial mission, you may install and use the Software free of charge.
 - **2.2 Commercial / Business / Government Trial.** Any Commercial Use entity may evaluate the Software free of charge for up to **10 days** from the date the Software is first run in business/evaluation mode on each Installation. Upon expiration of the 10-day trial, continued Commercial Use on that Installation requires a valid, active paid Commercial License.
-- **2.3 Paid Commercial License.** Upon purchasing a paid Commercial License (US$19.99 per year or US$1.99 per month per Installation, or a previously issued perpetual license) and redeeming a valid license key, LunarWerx grants you the right to use the Software for Commercial Use on the number of active Installations covered by your license while your subscription or perpetual grant remains active and unrevoked. You may transfer an active license to a replacement PC using the in-app transfer feature (**Settings › Licence**, subject to reasonable transfer limits). Subscriptions renew automatically until cancelled at <https://checkout.connections.icu/manage>.
+- **2.3 Paid Commercial License.** Upon purchasing a paid Commercial License (US$19.99 per year or US$1.99 per month per Installation, or a previously issued perpetual license) and redeeming a valid license key, LunarWerx grants you the right to use the Software for Commercial Use on the number of active Installations covered by your license while your subscription or perpetual grant remains active and unrevoked. You may transfer an active license to a replacement PC using the in-app transfer feature (**Settings › Licence**, subject to reasonable transfer limits). Subscriptions renew automatically until cancelled at <https://licences.lunarwerx.com/quickdictate/>.
 - **2.4 Prior MIT Releases.** Releases of QuickDictate through v0.8.0 were published under the MIT License. This Agreement does not retract permissions already granted under the MIT License for unmodified or derivative copies of v0.8.0 or earlier (whose MIT notice is preserved in repository history at commit `d09000c`).
 
 ### 3. Restrictions
@@ -82,8 +82,8 @@ This Agreement is governed by and construed in accordance with the laws of the *
 ### 11. Contact & Commercial Licensing
 
 - **Licensor:** LunarWerx LLC (trading as LunarWerx Studios) — <https://lunarwerx.com>
-- **Commercial Checkout (Yearly, US$19.99/yr):** <https://checkout.connections.icu/licence/e51d0115-9780-4547-9f92-49d462e484a8>
-- **Commercial Checkout (Monthly, US$1.99/mo):** <https://checkout.connections.icu/licence/955db7f6-6561-4a30-85d7-569ea3b3ff20>
-- **Manage / Cancel Subscription:** <https://checkout.connections.icu/manage>
+- **Commercial Checkout (Yearly, US$19.99/yr):** <https://licences.lunarwerx.com/quickdictate/buy/e51d0115-9780-4547-9f92-49d462e484a8>
+- **Commercial Checkout (Monthly, US$1.99/mo):** <https://licences.lunarwerx.com/quickdictate/buy/955db7f6-6561-4a30-85d7-569ea3b3ff20>
+- **Manage / Cancel Subscription:** <https://licences.lunarwerx.com/quickdictate/>
 - **Licensing, Refunds & Inquiries:** <lunawerx@gmail.com>
 - **Public Issue Tracker:** <https://github.com/LunarWerxs/QuickDictate/issues>

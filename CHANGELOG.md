@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.11.1] - 2027-01-01
+
+### Fixed
+
+- **Buying and licence keys work again.** Buy a licence, enter your key or move it to another PC as usual.
+
 ## [1.11.0] - 2026-12-30
 
 **TL;DR**
