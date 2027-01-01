@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.11.2] - 2027-01-01
+
+### Fixed
+
+- **Updates install by themselves again.** A new version is put in place while you are not dictating, and only when it carries our signature and is newer than yours. Prefer to click yourself? Settings, "Install updates by itself".
+
 ## [1.11.1] - 2027-01-01
 
 ### Fixed
