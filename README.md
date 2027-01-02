@@ -7,6 +7,8 @@ Voice typing for Windows 10 and 11. Press a key, talk, and your words are typed 
 **[Download for Windows](https://github.com/LunarWerxs/QuickDictate/releases/latest/download/quickdictate.exe)** · [Website](https://quickdictate.lunarwerx.com/) · [Full guide](docs/GUIDE.md) · [What's new](CHANGELOG.md)
 
 [![Release](https://img.shields.io/github/v/release/LunarWerxs/QuickDictate?sort=semver&color=2e7df6)](https://github.com/LunarWerxs/QuickDictate/releases) [![Downloads](https://img.shields.io/github/downloads/LunarWerxs/QuickDictate/total?color=2e7df6)](https://github.com/LunarWerxs/QuickDictate/releases) [![Stars](https://img.shields.io/github/stars/LunarWerxs/QuickDictate?color=f6b02e)](https://github.com/LunarWerxs/QuickDictate/stargazers) [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lunarwerxs-quickdictate-b0dc05a6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lunarwerxs-quickdictate-b0dc05a6)
+
 
 ## TL;DR
 
